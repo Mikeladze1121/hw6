@@ -1,0 +1,14 @@
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\bin\Debug\net10.0\hw6.exe
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\bin\Debug\net10.0\hw6.deps.json
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\bin\Debug\net10.0\hw6.runtimeconfig.json
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\bin\Debug\net10.0\hw6.dll
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\bin\Debug\net10.0\hw6.pdb
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\obj\Debug\net10.0\hw6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\obj\Debug\net10.0\hw6.AssemblyInfoInputs.cache
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\obj\Debug\net10.0\hw6.AssemblyInfo.cs
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\obj\Debug\net10.0\hw6.csproj.CoreCompileInputs.cache
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\obj\Debug\net10.0\hw6.dll
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\obj\Debug\net10.0\refint\hw6.dll
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\obj\Debug\net10.0\hw6.pdb
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\obj\Debug\net10.0\hw6.genruntimeconfig.cache
+C:\Users\Laptop\Desktop\it steo\hw6\hw6\hw6\obj\Debug\net10.0\ref\hw6.dll
